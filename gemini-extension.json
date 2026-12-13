@@ -1,0 +1,12 @@
+{
+  "name": "kimedai",
+  "version": "0.1.0",
+  "description": "決定台帳 kimedai(MCP)に接続し、会話の最初に台帳を読む・却下済みの案を確認する・決定を記録する",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "kimedai": {
+      "url": "https://mcp.kimedai.com/api/mcp",
+      "type": "http"
+    }
+  }
+}
